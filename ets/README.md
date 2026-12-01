@@ -65,7 +65,7 @@ python backend/check_consistency.py
 ## Struktur Proyek
 
 ```text
-blackout-city-game/
+ets/
 ├── backend/                   # Solver CSP Python, pemeriksa konsistensi, dan benchmark
 │   ├── blackout_csp/          # Paket inti CSP (dipakai di Python dan Pyodide)
 │   │   ├── bridge.py          # Jembatan JSON untuk Pyodide worker dan CLI
