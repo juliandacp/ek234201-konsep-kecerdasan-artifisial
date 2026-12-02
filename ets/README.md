@@ -109,7 +109,7 @@ ets/
 └── vite.config.ts
 ```
 
-## Cara Menjalankan di Lokal
+## Cara Menjalankan Server Lokal
 
 Pastikan **Node.js** (v20+) dan **Python** (3.10+) sudah terpasang, kemudian kloning repositori dan pasang dependensi:
 
