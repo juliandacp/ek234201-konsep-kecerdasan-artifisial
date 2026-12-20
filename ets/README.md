@@ -109,13 +109,13 @@ ets/
 └── vite.config.ts
 ```
 
-## Cara Menjalankan Server Lokal
+## Cara Menjalankan
 
 Pastikan **Node.js** (v20+) dan **Python** (3.10+) sudah terpasang, kemudian kloning repositori dan pasang dependensi:
 
 ```bash
-git clone https://github.com/juliandacp/ek234201-konsep-kecerdasan-artifisial/eas.git
-cd ek234201-konsep-kecerdasan-artifisial/ea
+git clone https://github.com/juliandacp/ek234201-konsep-kecerdasan-artifisial/ets.git
+cd ek234201-konsep-kecerdasan-artifisial/ets
 npm install
 ```
 
