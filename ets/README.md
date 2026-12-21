@@ -2,6 +2,14 @@
 
 **Blackout City** merupakan *game* puzzle berbasis grid dan simulasi kelistrikan untuk satu pemain yang dibangun menggunakan **React**, **TypeScript**, dan **Tailwind CSS**. Pemain berperan sebagai operator jaringan listrik kota yang menempatkan generator dalam jumlah terbatas pada jaringan jalan, lalu mengaktifkan bangunan (rumah dan rumah sakit) untuk memulihkan listrik di kawasan yang padam. Permainan terdiri dari 10 level kampanye dengan peringkat hingga 3 bintang. Proyek ini juga dilengkapi **solver *Constraint Satisfaction Problem* (CSP)** berbasis Python yang berjalan langsung di *browser* melalui **Pyodide**.
 
+## Anggota Tim
+
+- Yahdilil Haq Sarifuddin (NRP: 5025251021)
+- Julianda Caesar Prakoso (NRP: 5025251028)
+- Hasan Mohammadi (NRP: 5025251037)
+- Akhmad Fahmi (NRP: 5025251047)
+- Wahid Badar Abiddin (NRP: 5025221025)
+
 ## Fitur
 
 - **Sepuluh Level Kampanye**: Dari grid 4 × 4 hingga metropolis padat 8 × 8, dengan peringkat 1 hingga 3 bintang.
